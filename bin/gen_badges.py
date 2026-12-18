@@ -7,6 +7,7 @@ Fork of https://github.com/alexandru-dinu/programming-challenges/blob/main/adven
 
 import argparse
 import colorsys
+import datetime
 import json
 import os
 import time
@@ -36,7 +37,8 @@ assert UID is not None
 USER_AGENT = "https://github.com/KristobalJunta/aoc/blob/master/bin/gen_badges.py"
 AOC_URL = "https://adventofcode.com/{year}/leaderboard/private/view/{uid}.json"
 STAR = "⭐"
-YEARS = list(range(2025, 2014, -1))
+CURRENT_YEAR = datetime.date.today().year
+YEARS = list(range(CURRENT_YEAR, 2014, -1))
 NUM_YEARS = len(YEARS)
 
 
